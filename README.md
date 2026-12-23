@@ -10,7 +10,7 @@
 **Internal AD Domain:** `netlab.com`  
 **Project Status:** In Progress
 
-> **Note: **`k4n0ng.site` is used for the email domain because it is the domain currently registered and owned for this project. In a production scenario, the organization could register and use `netlab.com` as its public email domain instead.
+> **Note**: `k4n0ng.site` is used for the email domain because it is the domain currently registered and owned for this project. In a production scenario, the organization could register and use `netlab.com` as its public email domain instead.
 
 ## Project Overview
 
