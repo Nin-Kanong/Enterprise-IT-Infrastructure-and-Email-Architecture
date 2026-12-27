@@ -61,7 +61,7 @@ The project also covers secure external email communication, firewall protection
 | Directory Integration | LDAP / LDAPS |
 | Employee Email Client | Microsoft Outlook |
 | Webmail | SOGo |
-| Firewall | OPNsense (Planned) |
+| Firewall | OPNsense |
 | VPN | WireGuard (Planned) |
 | SIEM | Wazuh (Planned) |
 | Automation | n8n (Planned) |
